@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HRAPP/HRAPP.csproj" Id="400ca0a6-235d-470a-b889-a2c8ba7ea235" />
+  <Project Path="HRLib/HRLib.csproj" />
+</Solution>
